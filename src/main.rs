@@ -56,7 +56,7 @@ fn shape(sides: u32, mut size: f32, pos: Vector2) -> Vec<Vector2> {
     let mut points:Vec<Vector2> = Vec::new();
     for i in 1..sides + 1 {
         let first_angle = (2.0 * PI as f32 ) / sides as f32;
-        let mut angle:f32 = (i as f32 + 0.5) * first_angle + (PI as f32 / 2.0);
+        let angle:f32 = (i as f32 + 0.5) * first_angle + (PI as f32 / 2.0);
         let x: f32 = (angle.cos() * size) + pos.x;
         let y: f32 = (angle.sin() * size) + pos.y;
         points.push(Vector2::new(x, y));
