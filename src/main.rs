@@ -4,7 +4,7 @@ fn main() {
     let window_size: Vector2 = Vector2::new(680.0, 480.0); 
     let (mut rl, thread) = raylib::init()
         .size(window_size.x as i32, window_size.y as i32)
-        .title("Raylib Engine")
+        .title("Triangles In Polygons")
         .build();
 
     let mut draw_filled = true;
