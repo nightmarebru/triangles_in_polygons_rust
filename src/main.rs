@@ -73,8 +73,7 @@ fn main() {
         d.draw_text(&format!("Sides: {}, Up to Increase, Down to Decrease", sides as u64).to_string() , 0, 0, 10, Color::BLACK);
         d.draw_text("Press R to switch from wire frame and filled." , 0, 10, 10, Color::BLACK);
         d.draw_text("Q to zoom, E to back up" , 0, 20, 10, Color::BLACK);
-        d.draw_text(&format!("{}, {}", shape_clamp.x, shape_clamp.y) , 0, 30, 10, Color::BLACK);
-        d.draw_text(&format!("{}, {}, {}, {}", clamp.x as i64, clamp.y as i64, clamp.z as i64, clamp.w as i64) , 0, 40, 10, Color::BLACK);
+        d.draw_text("Press W A S D to move" , 0, 30, 10, Color::BLACK);
             
     }
 }
