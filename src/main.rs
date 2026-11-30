@@ -39,9 +39,9 @@ fn main() {
         
         position = Vector2::new(
             position.x.clamp(shape_clamp.x, window_size.x - shape_clamp.x) + 
-            ((rl.is_key_down(KeyboardKey::KEY_D) as i8 - rl.is_key_down(KeyboardKey::KEY_A) as i8) as f32 * speed * delta),
+            ((rl.is_key_down(KeyboardKey::KEY_A) as i8 - rl.is_key_down(KeyboardKey::KEY_D) as i8) as f32 * speed * delta),
             position.y.clamp(shape_clamp.y,window_size.y - shape_clamp.y) + 
-            ((rl.is_key_down(KeyboardKey::KEY_S) as i8 - rl.is_key_down(KeyboardKey::KEY_W) as i8) as f32 * speed * delta)
+            ((rl.is_key_down(KeyboardKey::KEY_W) as i8 - rl.is_key_down(KeyboardKey::KEY_S) as i8) as f32 * speed * delta)
         );
         
         let mut d = rl.begin_drawing(&thread);
